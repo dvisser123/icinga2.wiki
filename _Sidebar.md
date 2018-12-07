@@ -1,1 +1,1 @@
-This is the index of the file 
+Liquid SMSC info and troubleshooting 
