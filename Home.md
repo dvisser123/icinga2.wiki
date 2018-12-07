@@ -17,7 +17,7 @@ Jasmin is configured via Telnet. Basics: TAB TAB to show commands. `ok` to submi
 
 a.) telnet 127.0.0.1 8990 <br>
 b.) Username: jcliadmin / Password: jclipwd <br>
-c.) Check status of the binds: `smpccm -l` <br>
+c.) Check status of the binds: `smpccm -l` <br>![](/home/oem/Downloads/Liquid SMSC Down (Neotel SIP Trunk Down!)/images/image1.png)
 
 
 
