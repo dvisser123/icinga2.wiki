@@ -1,6 +1,6 @@
 ![](https://sudonum.com/img/logo.png)
 
-                           Liquid SMSC Down (Neotel SIP Trunk Down!
+                           Liquid SMSC Down (Neotel SIP Trunk Down!)
 
 ***Overview***
 
