@@ -1,4 +1,4 @@
-__![](https://sudonum.com/img/logo.png)
+![](https://sudonum.com/img/logo.png)
 
                            Liquid SMSC Down (Neotel SIP Trunk Down!
 
@@ -13,7 +13,7 @@ Jasmin is configured via Telnet. Basics: TAB TAB to show commands. `ok` to submi
 1.) Log into smppir1.sudonum.com <br>
 2.) Change Default SMS MT route <br>
 
-![](file:///home/image1.png)
+![](![](file:///home/image1.png))
 
 a.) telnet 127.0.0.1 8990 <br>
 b.) Username: jcliadmin / Password: jclipwd <br>
