@@ -9,6 +9,8 @@ Jasmin is configured via Telnet. Basics: TAB TAB to show commands. `ok` to submi
 
 1.) Log into smppir1.sudonum.com <br>
 2.) Change Default SMS MT route <br>
+
+
 a.) telnet 127.0.0.1 8990 <br>
 b.) Username: jcliadmin / Password: jclipwd <br>
 c.) Check status of the binds: `smpccm -l` <br>
